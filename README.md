@@ -1,16 +1,76 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**anass123456-png/anass123456-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anas Afifi 👋
 
-Here are some ideas to get you started:
+### **Software Test Engineer (Manual & Automation) | ISTQB® 3x Certified**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Ensuring high-quality, crash-free software across ERP, POS, Web, and Mobile applications.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-afifi-904270346/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anas.kamel.afifi@gmail.com)
+[![Location](https://img.shields.io/badge/Cairo%2C%20Egypt-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🔭 **Software Test Engineer** at **Albadr Smart System** *(Egypt / Saudi Arabia)* — testing **POS (Point of Sale)** systems, **ERP** workflows, and **Van Sales Mobile Apps** (offline/online sync, Bluetooth portable printers, barcode scanners, and GPS tracking).
+- 🎓 Pursuing a **Software Engineering Diploma** at **FGSSR – Cairo University** *(Oct 2025 – Jun 2026)*.
+- 🏆 **3× ISTQB® Certified** — Foundation Level V4.0, Mobile Application Testing, and Testing with Generative AI.
+- 🎯 Focused on **Test Case Design**, **UI & API Automation**, **Bug Reporting**, and close developer collaboration in **Agile/Scrum** teams.
+
+---
+
+## 🏆 Certifications & Education
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| **ISTQB® Certified Tester – Testing with Generative AI** *(CT-GenAI)* | ISTQB® | Oct 2026 |
+| **ISTQB® Certified Tester – Mobile Application Testing** *(CT-MAT)* | ISTQB® | Oct 2025 |
+| **ISTQB® Certified Tester – Foundation Level V4.0** *(CTFL)* | ISTQB® | Aug 2025 |
+| **Software Engineering Diploma** | FGSSR – Cairo University | 2025 – 2026 |
+| **Software Testing Diploma** | Route Academy | Jun 2025 |
+
+---
+
+## 🛠️ Tech Stack & QA Tools
+
+### Automation & Programming
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium%20WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF7F00?style=for-the-badge&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### API, Performance & Database Testing
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logoColor=white)
+![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### QA Management & Version Control
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+
+---
+
+## 🚀 Featured QA Projects
+
+| Project | Type | Highlights |
+| :--- | :--- | :--- |
+| [**E-YOUTH Automation Suite**](https://github.com/anass123456-png/E_youth) | **Automation (UI)** | End-to-end automated tests for the EYouth Learning Platform using **Java, Selenium WebDriver, TestNG, Maven**, and **Page Object Model (POM)**. |
+| [**Manual QA Testing Portfolio**](https://github.com/anass123456-png/manual-project-s-1) | **Manual QA** | Structured test cases & defect reports for **Reb In ERP System** (6 core ERP modules), **EYouth Platform** (SRS-based), and **Guru99**. |
+
+---
+
+## 🤝 Let's Connect
+
+Feel free to reach out for QA collaboration, testing discussions, or software quality opportunities!
+
+- 💼 **LinkedIn:** [linkedin.com/in/anas-afifi-904270346](https://www.linkedin.com/in/anas-afifi-904270346/)
+- 📧 **Email:** [anas.kamel.afifi@gmail.com](mailto:anas.kamel.afifi@gmail.com)
