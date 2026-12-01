@@ -19,7 +19,7 @@
 - 🔭 **Software Test Engineer** at **Albadr Smart System** *(Egypt / Saudi Arabia)* — testing **POS (Point of Sale)** systems, **ERP** workflows, and **Van Sales Mobile Apps** (offline/online sync, Bluetooth portable printers, barcode scanners, and GPS tracking).
 - 🎓 Pursuing a **Software Engineering Diploma** at **FGSSR – Cairo University** *(Oct 2025 – Jun 2026)*.
 - 🏆 **3× ISTQB® Certified** — Foundation Level V4.0, Mobile Application Testing, and Testing with Generative AI.
-- 🎯 Focused on **Test Case Design**, **UI & API Automation**, **Bug Reporting**, and close developer collaboration in **Agile/Scrum** teams.
+- 🎯 Focused on **Test Case Design**, **UI & API Automation (Playwright & Selenium)**, **Bug Reporting**, and close developer collaboration in **Agile/Scrum** teams.
 
 ---
 
@@ -38,6 +38,9 @@
 ## 🛠️ Tech Stack & QA Tools
 
 ### Automation & Programming
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium%20WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF7F00?style=for-the-badge&logoColor=white)
@@ -63,6 +66,7 @@
 
 | Project | Type | Highlights |
 | :--- | :--- | :--- |
+| [**AlbadrPro ERP Automation Suite**](https://github.com/anas-afifi/AlbadrPro-Automation) | **Automation (E2E / ERP)** | Playwright & JavaScript (POM) automation suite for AlbadrPro ERP covering **Maintenance**, **Discount Coupons & 15% VAT POS math**, **Items Profit Reports**, RBAC permissions, automated data seeding, and a **live assertions dashboard**. |
 | [**E-YOUTH Automation Suite**](https://github.com/anas-afifi/E_youth) | **Automation (UI)** | End-to-end automated tests for the EYouth Learning Platform using **Java, Selenium WebDriver, TestNG, Maven**, and **Page Object Model (POM)**. |
 | [**Manual QA Testing Portfolio**](https://github.com/anas-afifi/manual-project-s-1) | **Manual QA** | Structured test cases & defect reports for **Reb In ERP System** (6 core ERP modules), **EYouth Platform** (SRS-based), and **Guru99**. |
 
