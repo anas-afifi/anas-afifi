@@ -63,8 +63,8 @@
 
 | Project | Type | Highlights |
 | :--- | :--- | :--- |
-| [**E-YOUTH Automation Suite**](https://github.com/anass123456-png/E_youth) | **Automation (UI)** | End-to-end automated tests for the EYouth Learning Platform using **Java, Selenium WebDriver, TestNG, Maven**, and **Page Object Model (POM)**. |
-| [**Manual QA Testing Portfolio**](https://github.com/anass123456-png/manual-project-s-1) | **Manual QA** | Structured test cases & defect reports for **Reb In ERP System** (6 core ERP modules), **EYouth Platform** (SRS-based), and **Guru99**. |
+| [**E-YOUTH Automation Suite**](https://github.com/anas-afifi/E_youth) | **Automation (UI)** | End-to-end automated tests for the EYouth Learning Platform using **Java, Selenium WebDriver, TestNG, Maven**, and **Page Object Model (POM)**. |
+| [**Manual QA Testing Portfolio**](https://github.com/anas-afifi/manual-project-s-1) | **Manual QA** | Structured test cases & defect reports for **Reb In ERP System** (6 core ERP modules), **EYouth Platform** (SRS-based), and **Guru99**. |
 
 ---
 
